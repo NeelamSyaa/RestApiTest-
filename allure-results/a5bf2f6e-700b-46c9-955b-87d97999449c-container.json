@@ -1,0 +1,1 @@
+{"uuid":"a5bf2f6e-700b-46c9-955b-87d97999449c","name":"com.test.restapi.java.CreatePostApi","children":["e0c756fe-0241-4b69-8097-ca7f8dc60d65"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765435858232,"stop":1765435858526}],"afters":[],"start":1765435858207,"stop":1765435858846}
